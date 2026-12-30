@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "dining_district:block/cashier" },
+    "facing=east": { "model": "dining_district:block/cashier", "y": 90 },
+    "facing=south": { "model": "dining_district:block/cashier", "y": 180 },
+    "facing=west": { "model": "dining_district:block/cashier", "y": 270 }
+  }
+}
